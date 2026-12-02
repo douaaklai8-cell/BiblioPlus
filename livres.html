@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiblioPlus | Catalogue</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hdr">
+    <div class="cont hrow"><a class="logo" href="index.html">Biblio<span>Plus</span></a>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a class="on" href="livres.html">Nos livres</a>
+        <a href="emprunts.html">Emprunts</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="acts"><a class="login" href="connexion.html">Connexion</a>
+        <a class="btn btn-sm" href="inscription.html">S'inscrire</a>
+    </div>
+</div>
+</header>
+<main>
+    <section class="banner">
+        <div class="cont">
+            <p class="eyebrow">À VOUS DE CHOISIR</p>
+            <h1>Notre catalogue</h1><p>Parcourez notre sélection et trouvez votre prochaine lecture.</p>
+        </div>
+    </section>
+    <section class="cont catalog">
+        <div class="tools">
+            <div class="search">
+            <label for="recherche">Rechercher un livre</label><input type="search" id="recherche" placeholder="Ex. : Le Petit Prince">
+        </div>
+        <div class="search">
+            <label for="categorie">Catégorie</label>
+            <select id="categorie">
+            <option value="tous">Toutes les catégories</option>
+            <option value="roman">Roman</option>
+            <option value="science">Science</option>
+            <option value="histoire">Histoire</option>
+            <option value="developpement">Développement personnel</option>
+        </select>
+    </div>
+</div>
+<p id="compteur" class="count">6 livres disponibles</p>
+<div class="books" id="liste-livres">
+<article class="book" data-title="le petit prince" data-category="roman">
+    <img src="images/livres.jpg" alt="Collection de livres">
+    <div class="info">
+        <span class="cat">Roman</span>
+        <h2>Le Petit Prince</h2>
+        <p class="author">Antoine de Saint-Exupéry</p>
+        <p>Un conte poétique qui invite à voir le monde avec le cœur.</p>
+        <button class="btn borrow" type="button">Demander l'emprunt</button>
+    </div>
+</article>
+<article class="book" data-title="les misérables" data-category="roman">
+    <img src="images/lecture.jpg" alt="Livres sur une table">
+    <div class="info">
+        <span class="cat">Roman</span>
+        <h2>Les Misérables</h2>
+        <p class="author">Victor Hugo</p>
+        <p>Une grande histoire de justice, de courage et de rédemption.</p>
+        <button class="btn borrow" type="button">Demander l'emprunt</button>
+    </div>
+</article>
+<article class="book" data-title="une brève histoire du temps" data-category="science">
+    <img src="images/livres.jpg" alt="Livres rangés dans une bibliothèque">
+    <div class="info">
+        <span class="cat">Science</span>
+        <h2>Une brève histoire du temps</h2>
+        <p class="author">Stephen Hawking</p>
+        <p>Une introduction fascinante aux mystères de l'univers.</p>
+        <button class="btn borrow" type="button">Demander l'emprunt</button>
+    </div>
+</article>
+<article class="book" data-title="sapiens" data-category="histoire">
+    <img src="images/bibliotheque.jpg" alt="Grande bibliothèque lumineuse">
+    <div class="info">
+        <span class="cat">Histoire</span>
+        <h2>Sapiens</h2>
+        <p class="author">Yuval Noah Harari</p><p>Un voyage à travers l'histoire de l'humanité.</p>
+        <button class="btn borrow" type="button">Demander l'emprunt</button>
+    </div>
+</article>
+<article class="book" data-title="l'art subtil de s'en foutre" data-category="developpement">
+    <img src="images/lecture.jpg" alt="Livres et tasse de café">
+    <div class="info">
+        <span class="cat">Développement personnel</span>
+        <h2>L'art subtil de s'en foutre</h2>
+        <p class="author">Mark Manson</p>
+        <p>Une autre manière de réfléchir à ses priorités.</p>
+        <button class="btn borrow" type="button">Demander l'emprunt</button>
+    </div>
+</article>
+<article class="book" data-title="le pouvoir des habitudes" data-category="developpement">
+    <img src="images/livres.jpg" alt="Livres colorés sur une étagère">
+    <div class="info">
+        <span class="cat">Développement personnel</span>
+        <h2>Le pouvoir des habitudes</h2>
+        <p class="author">Charles Duhigg</p>
+        <p>Comprendre comment se forment les habitudes et comment les changer.</p>
+        <button class="btn borrow" type="button">Demander l'emprunt</button>
+    </div>
+</article>
+</div>
+<p id="aucun-resultat" class="empty" style="display:none">Aucun livre ne correspond à votre recherche.</p>
+</section>
+</main>
+<footer class="ftr"><div class="cont fgrid">
+    <div><a class="logo flogo" href="index.html">Biblio<span>Plus</span></a>
+        <p>Votre espace de découverte et de lecture.</p>
+    </div>
+    <div>
+        <h3>Navigation</h3>
+        <a href="index.html">Accueil</a>
+        <a href="emprunts.html">Emprunts</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <div>
+        <h3>À propos du projet</h3>
+        <p>Réalisé par : <strong>[Nom et prénom]</strong></p>
+        <p>Classe : <strong>[Groupe / Classe]</strong></p>
+    </div>
+</div>
+<div class="cont copy">© 2026 BiblioPlus — Projet pédagogique.</div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BiblioPlus | Contact</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+<body>
+    <header class="hdr">
+        <div class="cont hrow">
+            <a class="logo" href="index.html">Biblio<span>Plus</span></a>
+            <nav>
+                <a href="index.html">Accueil</a>
+                <a href="livres.html">Nos livres</a>
+                <a href="emprunts.html">Emprunts</a>
+                <a class="on" href="contact.html">Contact</a>
+            </nav>
+            <div class="acts">
+                <a class="login" href="connexion.html">Connexion</a>
+                <a class="btn btn-sm" href="inscription.html">S'inscrire</a>
+            </div>
+        </div>
+    </header>
+<main>
+    <section class="banner">
+        <div class="cont">
+            <p class="eyebrow">NOUS SOMMES À VOTRE ÉCOUTE</p>
+            <h1>Contactez-nous</h1>
+            <p>Une question ou une suggestion ? Écrivez-nous.</p>
+        </div>
+    </section>
+    <section class="cont contact">
+        <div class="cinfo">
+            <h2>Parlons lecture !</h2>
+            <p>Notre équipe est heureuse de recevoir vos remarques et vos suggestions pour améliorer BiblioPlus.</p>
+            <div class="detail">
+                <strong>E-mail</strong>
+                <span>contact@biblioplus.tn</span>
+            </div>
+            <div class="detail">
+                <strong>Disponibilité</strong>
+                <span>Du lundi au vendredi</span>
+            </div>
+        </div>
+        <section class="cform">
+            <form id="form-contact">
+                <label for="contact-nom">Nom</label> <input type="text" id="contact-nom" required placeholder="Votre nom">
+                <label for="contact-email">E-mail</label><input type="email" id="contact-email" required placeholder="Votre adresse e-mail">
+                <label for="sujet">Sujet</label>
+                <select id="sujet">
+                    <option>Information</option>
+                    <option>Suggestion</option>
+                    <option>Problème technique</option>
+                </select>
+                <label for="message">Message</label><textarea id="message" rows="5" required placeholder="Votre message..."></textarea>
+                <p id="erreur-contact" class="error"></p>
+                <button class="btn submit" type="submit">Envoyer le message</button>
+            </form>
+        </section>
+    </section>
+</main>
+<footer class="ftr">
+    <div class="cont fgrid">
+        <div><a class="logo flogo" href="index.html">Biblio<span>Plus</span></a>
+            <p>Votre espace de découverte et de lecture.</p>
+        </div>
+        <div>
+            <h3>Navigation</h3>
+            <a href="index.html">Accueil</a>
+            <a href="livres.html">Catalogue</a>
+            <a href="emprunts.html">Emprunts</a>
+        </div>
+        <div>
+            <h3>À propos du projet</h3>
+            <p>Réalisé par : <strong>[Nom et prénom]</strong></p>
+            <p>Classe : <strong>[Groupe / Classe]</strong></p>
+        </div>
+    </div>
+    <div class="cont copy">© 2026 BiblioPlus — Projet pédagogique.</div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>
